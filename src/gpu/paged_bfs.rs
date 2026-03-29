@@ -44,7 +44,7 @@ use std::collections::VecDeque;
 /// Process a single node's neighbors within its tile, updating distances
 #[allow(clippy::cast_possible_truncation)]
 fn process_node_neighbors(
-    coordinator: &PagingCoordinator<'_>,
+    coordinator: &PagingCoordinator,
     node: NodeId,
     distances: &mut [u32],
     current_level: u32,

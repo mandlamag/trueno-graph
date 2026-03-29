@@ -1,0 +1,15 @@
+[package]
+name = "trueno-graph-py"
+version = "0.1.0"
+edition = "2021"
+description = "Python bindings for trueno-graph"
+license = "MIT"
+
+[lib]
+name = "trueno_graph"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.24", features = ["extension-module"] }
+trueno-graph = { path = "..", features = ["storage"] }
+anyhow = "1"

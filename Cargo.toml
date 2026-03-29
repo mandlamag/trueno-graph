@@ -65,7 +65,7 @@ gpu = ["wgpu", "bytemuck", "futures-intrusive"]
 # Workspace lints (PMAT best practices from trueno-db/trueno)
 [workspace]
 resolver = "2"
-members = ["."]
+members = [".", "py"]
 
 [workspace.package]
 edition = "2021"
